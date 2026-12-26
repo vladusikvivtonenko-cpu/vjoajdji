@@ -1,0 +1,12 @@
+{
+  "screen.quickgrab.delay": "Delay: %s ms",
+  "key.quickgrab.grab": "Grab first slot item",
+  "category.quickgrab": "Quick Grab",
+  "screen.quickgrab.title": "Quick Grab: controls",
+  "screen.quickgrab.key": "Key: %s",
+  "screen.quickgrab.press": "> Press a key (Esc to unbind) <",
+  "message.quickgrab.unavailable": "Not available in creative, spectator or while riding with an inventory",
+  "message.quickgrab.not_opened": "Inventory did not open",
+  "message.quickgrab.nothing": "Slot is empty or cursor is busy",
+  "message.quickgrab.rejected": "Server did not confirm the pickup"
+}

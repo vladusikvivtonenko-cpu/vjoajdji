@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "quickgrab",
+  "version": "${version}",
+  "name": "QuickGrab",
+  "description": "QuickGrab client mod with adjustable delay.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.quickgrab.QuickGrabClient"
+    ],
+    "modmenu": [
+      "com.example.quickgrab.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
